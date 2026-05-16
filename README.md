@@ -1,2 +1,2 @@
-# projekt-algorytmy
-Projekt w ramach kursu "Algorytmy i złożoność obliczeniowa"
+# Algorithm project
+University project comparing sorting algorithms and data structures
