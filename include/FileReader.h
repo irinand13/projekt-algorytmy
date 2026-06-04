@@ -20,12 +20,12 @@ class FileReader {
     //do niej odczytane wartości
     template <typename T>
     static Array <T> readToArray (const string& fileName) {
-        fstream file(fileName);
+        ifstream file(fileName);
         int size;
         T t;
 
         if(!file.is_open()) {
-            cerr << "Error opening file " << fileName << endl;
+            std::cerr << "Error opening file " << fileName << endl;
             throw std::runtime_error("Cannot open file: " + fileName);
         }else {
             file>>size;
@@ -43,7 +43,7 @@ class FileReader {
     //do niej odczytane wartości
     template <typename T>
     static SinglyLinkedList<T> readToSinglyLinkedList (const string& fileName) {
-        fstream file(fileName);
+        ifstream file(fileName);
         int size;
         T t;
 
@@ -65,7 +65,7 @@ class FileReader {
     //do niej odczytane wartości
     template <typename T>
     static DoublyLinkedList<T> readToDoublyLinkedList (const string& fileName) {
-        fstream file(fileName);
+        ifstream file(fileName);
         int size;
         T t;
 
@@ -86,7 +86,7 @@ class FileReader {
     // Odczytuje wartości z pliku i dodaje je na stos
     template <typename T>
     static Stack<T> readToStack(const string& fileName) {
-        fstream file(fileName);
+        ifstream file(fileName);
         int size;
         T t;
 
@@ -107,7 +107,7 @@ class FileReader {
     // Odczytuje wartości z pliku i buduje drzewo binarne (BST)
     template <typename T>
     static BinaryTree<T> readToBinaryTree(const string& fileName) {
-        fstream file(fileName);
+        ifstream file(fileName);
         int size;
         T t;
 

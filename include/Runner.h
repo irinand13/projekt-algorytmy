@@ -62,7 +62,7 @@ private:
     //zapisuje wyniki do pliku
     template <typename T>
     void runSingleFile() {
-        std::cout << "DEBUG: Start runSingleFile" << std::endl;
+        std::cout << "Start runSingleFile" << std::endl;
         std::string inFile = Parameters::inputFile;
         std::string outFile = Parameters::outputFile;
 
