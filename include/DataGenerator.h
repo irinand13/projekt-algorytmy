@@ -10,7 +10,7 @@
 #include "ArraySort.h"
 #include "SinglyLinkedListSort.h"
 #include "DoublyLinkedListSort.h"
-
+#include "climits"
 namespace DataGenerator
 {
     //Generuje wartości różnych typów

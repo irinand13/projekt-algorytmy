@@ -92,7 +92,6 @@ class DoublyLinkedList {
         return current->data;
     }
 
-
     //dodaje element na koniec listy
     void push_back(T d) {
         Node *newNode = new Node(d);

@@ -26,7 +26,7 @@ class FileReader {
 
         if(!file.is_open()) {
             cerr << "Error opening file " << fileName << endl;
-            return Array<T>(0);
+            throw std::runtime_error("Cannot open file: " + fileName);
         }else {
             file>>size;
 
